@@ -1,0 +1,246 @@
+### Starting TaskPrologue of job 952983 on tg060 at Mon 09 Dec 2024 12:43:19 PM CET
+Running on cores 0-1,8-9,17,21,24-25 with governor ondemand
+Mon Dec  9 12:43:19 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:18:00.0 Off |                  N/A |
+| 29%   25C    P8             22W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Starting training...
+Epoch 1/198, Loss: 1.1709, Validation Accuracy: 0.5225
+Epoch 2/198, Loss: 1.0858, Validation Accuracy: 0.5164
+Epoch 3/198, Loss: 1.0740, Validation Accuracy: 0.4692
+Epoch 4/198, Loss: 1.0652, Validation Accuracy: 0.5179
+Epoch 5/198, Loss: 1.0625, Validation Accuracy: 0.5202
+Epoch 6/198, Loss: 1.0568, Validation Accuracy: 0.5217
+Epoch 7/198, Loss: 1.0527, Validation Accuracy: 0.5293
+Epoch 8/198, Loss: 1.0379, Validation Accuracy: 0.5339
+Epoch 9/198, Loss: 1.0406, Validation Accuracy: 0.5187
+Epoch 10/198, Loss: 1.0334, Validation Accuracy: 0.5415
+Epoch 11/198, Loss: 1.0244, Validation Accuracy: 0.5339
+Epoch 12/198, Loss: 1.0195, Validation Accuracy: 0.5339
+Epoch 13/198, Loss: 1.0133, Validation Accuracy: 0.5430
+Epoch 14/198, Loss: 1.0044, Validation Accuracy: 0.5339
+Epoch 15/198, Loss: 1.0160, Validation Accuracy: 0.5552
+Epoch 16/198, Loss: 1.0098, Validation Accuracy: 0.5484
+Epoch 17/198, Loss: 0.9929, Validation Accuracy: 0.5377
+Epoch 18/198, Loss: 0.9856, Validation Accuracy: 0.5575
+Epoch 19/198, Loss: 0.9711, Validation Accuracy: 0.5484
+Epoch 20/198, Loss: 0.9527, Validation Accuracy: 0.5354
+Epoch 21/198, Loss: 0.9456, Validation Accuracy: 0.5605
+Epoch 22/198, Loss: 0.9414, Validation Accuracy: 0.5484
+Epoch 23/198, Loss: 0.9282, Validation Accuracy: 0.5811
+Epoch 24/198, Loss: 0.9100, Validation Accuracy: 0.5666
+Epoch 25/198, Loss: 0.9108, Validation Accuracy: 0.5727
+Epoch 26/198, Loss: 0.8678, Validation Accuracy: 0.5468
+Epoch 27/198, Loss: 0.8630, Validation Accuracy: 0.5651
+Epoch 28/198, Loss: 0.8431, Validation Accuracy: 0.5659
+Epoch 29/198, Loss: 0.8080, Validation Accuracy: 0.5659
+Epoch 30/198, Loss: 0.8151, Validation Accuracy: 0.5674
+Epoch 31/198, Loss: 0.7928, Validation Accuracy: 0.5834
+Epoch 32/198, Loss: 0.7705, Validation Accuracy: 0.5758
+Epoch 33/198, Loss: 0.7768, Validation Accuracy: 0.5598
+Epoch 34/198, Loss: 0.7589, Validation Accuracy: 0.5400
+Epoch 35/198, Loss: 0.7624, Validation Accuracy: 0.5605
+Epoch 36/198, Loss: 0.7532, Validation Accuracy: 0.5857
+Epoch 37/198, Loss: 0.7387, Validation Accuracy: 0.5720
+Epoch 38/198, Loss: 0.7739, Validation Accuracy: 0.2688
+Epoch 39/198, Loss: 0.7621, Validation Accuracy: 0.5704
+Epoch 40/198, Loss: 0.7186, Validation Accuracy: 0.5887
+Epoch 41/198, Loss: 0.7164, Validation Accuracy: 0.5750
+Epoch 42/198, Loss: 0.6961, Validation Accuracy: 0.5765
+Epoch 43/198, Loss: 0.6863, Validation Accuracy: 0.5826
+Epoch 44/198, Loss: 0.6824, Validation Accuracy: 0.5796
+Epoch 45/198, Loss: 0.6750, Validation Accuracy: 0.5963
+Epoch 46/198, Loss: 0.6632, Validation Accuracy: 0.5735
+Epoch 47/198, Loss: 0.6446, Validation Accuracy: 0.5560
+Epoch 48/198, Loss: 0.6536, Validation Accuracy: 0.5583
+Epoch 49/198, Loss: 0.6492, Validation Accuracy: 0.5804
+Epoch 50/198, Loss: 0.6393, Validation Accuracy: 0.5605
+Epoch 51/198, Loss: 0.6459, Validation Accuracy: 0.5804
+Epoch 52/198, Loss: 0.6313, Validation Accuracy: 0.5765
+Epoch 53/198, Loss: 0.6199, Validation Accuracy: 0.5674
+Epoch 54/198, Loss: 0.6199, Validation Accuracy: 0.5605
+Epoch 55/198, Loss: 0.6070, Validation Accuracy: 0.5773
+Epoch 56/198, Loss: 0.6136, Validation Accuracy: 0.5849
+Epoch 57/198, Loss: 0.6010, Validation Accuracy: 0.5925
+Epoch 58/198, Loss: 0.5992, Validation Accuracy: 0.5819
+Epoch 59/198, Loss: 0.5931, Validation Accuracy: 0.5727
+Epoch 60/198, Loss: 0.5719, Validation Accuracy: 0.5583
+Epoch 61/198, Loss: 0.5816, Validation Accuracy: 0.5750
+Epoch 62/198, Loss: 0.5652, Validation Accuracy: 0.5796
+Epoch 63/198, Loss: 0.5532, Validation Accuracy: 0.5621
+Epoch 64/198, Loss: 0.5439, Validation Accuracy: 0.5788
+Epoch 65/198, Loss: 0.5334, Validation Accuracy: 0.5781
+Epoch 66/198, Loss: 0.5208, Validation Accuracy: 0.5788
+Epoch 67/198, Loss: 0.5261, Validation Accuracy: 0.5583
+Epoch 68/198, Loss: 0.4913, Validation Accuracy: 0.5895
+Epoch 69/198, Loss: 0.4950, Validation Accuracy: 0.5842
+Epoch 70/198, Loss: 0.4768, Validation Accuracy: 0.5788
+Epoch 71/198, Loss: 0.4872, Validation Accuracy: 0.5651
+Epoch 72/198, Loss: 0.4542, Validation Accuracy: 0.5750
+Epoch 73/198, Loss: 0.4431, Validation Accuracy: 0.5796
+Epoch 74/198, Loss: 0.4316, Validation Accuracy: 0.5552
+Epoch 75/198, Loss: 0.4206, Validation Accuracy: 0.5689
+Epoch 76/198, Loss: 0.4146, Validation Accuracy: 0.5506
+Epoch 77/198, Loss: 0.3796, Validation Accuracy: 0.5826
+Epoch 78/198, Loss: 0.3941, Validation Accuracy: 0.5781
+Epoch 79/198, Loss: 0.3596, Validation Accuracy: 0.5720
+Epoch 80/198, Loss: 0.3384, Validation Accuracy: 0.5628
+Epoch 81/198, Loss: 0.3809, Validation Accuracy: 0.5720
+Epoch 82/198, Loss: 0.4125, Validation Accuracy: 0.5773
+Epoch 83/198, Loss: 0.3239, Validation Accuracy: 0.5522
+Epoch 84/198, Loss: 0.2835, Validation Accuracy: 0.5834
+Epoch 85/198, Loss: 0.2783, Validation Accuracy: 0.5651
+Epoch 86/198, Loss: 0.2721, Validation Accuracy: 0.5689
+Epoch 87/198, Loss: 0.2565, Validation Accuracy: 0.5750
+Epoch 88/198, Loss: 0.2376, Validation Accuracy: 0.5651
+Epoch 89/198, Loss: 0.2131, Validation Accuracy: 0.5506
+Epoch 90/198, Loss: 0.1803, Validation Accuracy: 0.5605
+Epoch 91/198, Loss: 0.2234, Validation Accuracy: 0.5621
+Epoch 92/198, Loss: 0.1694, Validation Accuracy: 0.5552
+Epoch 93/198, Loss: 0.1690, Validation Accuracy: 0.5682
+Epoch 94/198, Loss: 0.1669, Validation Accuracy: 0.5651
+Epoch 95/198, Loss: 0.1384, Validation Accuracy: 0.5689
+Epoch 96/198, Loss: 0.1757, Validation Accuracy: 0.5819
+Epoch 97/198, Loss: 0.1747, Validation Accuracy: 0.5575
+Epoch 98/198, Loss: 0.1417, Validation Accuracy: 0.5506
+Epoch 99/198, Loss: 0.1047, Validation Accuracy: 0.5796
+Epoch 100/198, Loss: 0.1281, Validation Accuracy: 0.5720
+Epoch 101/198, Loss: 0.1313, Validation Accuracy: 0.5666
+Epoch 102/198, Loss: 0.1044, Validation Accuracy: 0.5628
+Epoch 103/198, Loss: 0.0830, Validation Accuracy: 0.5644
+Epoch 104/198, Loss: 0.1165, Validation Accuracy: 0.5270
+Epoch 105/198, Loss: 0.1110, Validation Accuracy: 0.5689
+Epoch 106/198, Loss: 0.0865, Validation Accuracy: 0.5590
+Epoch 107/198, Loss: 0.0888, Validation Accuracy: 0.5590
+Epoch 108/198, Loss: 0.0929, Validation Accuracy: 0.5773
+Epoch 109/198, Loss: 0.0831, Validation Accuracy: 0.5781
+Epoch 110/198, Loss: 0.0807, Validation Accuracy: 0.5804
+Epoch 111/198, Loss: 0.0716, Validation Accuracy: 0.5446
+Epoch 112/198, Loss: 0.0892, Validation Accuracy: 0.5659
+Epoch 113/198, Loss: 0.0620, Validation Accuracy: 0.5636
+Epoch 114/198, Loss: 0.0782, Validation Accuracy: 0.5537
+Epoch 115/198, Loss: 0.0760, Validation Accuracy: 0.5636
+Epoch 116/198, Loss: 0.0653, Validation Accuracy: 0.5750
+Epoch 117/198, Loss: 0.0730, Validation Accuracy: 0.5880
+Epoch 118/198, Loss: 0.0593, Validation Accuracy: 0.5514
+Epoch 119/198, Loss: 0.0797, Validation Accuracy: 0.5773
+Epoch 120/198, Loss: 0.0630, Validation Accuracy: 0.5644
+Epoch 121/198, Loss: 0.0707, Validation Accuracy: 0.5666
+Epoch 122/198, Loss: 0.0734, Validation Accuracy: 0.5872
+Epoch 123/198, Loss: 0.0593, Validation Accuracy: 0.5781
+Epoch 124/198, Loss: 0.0672, Validation Accuracy: 0.5628
+Epoch 125/198, Loss: 0.0745, Validation Accuracy: 0.5887
+Epoch 126/198, Loss: 0.0433, Validation Accuracy: 0.5621
+Epoch 127/198, Loss: 0.0440, Validation Accuracy: 0.5712
+Epoch 128/198, Loss: 0.0481, Validation Accuracy: 0.5773
+Epoch 129/198, Loss: 0.0497, Validation Accuracy: 0.5765
+Epoch 130/198, Loss: 0.0468, Validation Accuracy: 0.5781
+Epoch 131/198, Loss: 0.0753, Validation Accuracy: 0.5583
+Epoch 132/198, Loss: 0.0484, Validation Accuracy: 0.5651
+Epoch 133/198, Loss: 0.0527, Validation Accuracy: 0.5826
+Epoch 134/198, Loss: 0.0679, Validation Accuracy: 0.5491
+Epoch 135/198, Loss: 0.0455, Validation Accuracy: 0.5720
+Epoch 136/198, Loss: 0.0356, Validation Accuracy: 0.5506
+Epoch 137/198, Loss: 0.0513, Validation Accuracy: 0.5415
+Epoch 138/198, Loss: 0.0557, Validation Accuracy: 0.5621
+Epoch 139/198, Loss: 0.0336, Validation Accuracy: 0.5537
+Epoch 140/198, Loss: 0.0412, Validation Accuracy: 0.5750
+Epoch 141/198, Loss: 0.0517, Validation Accuracy: 0.5765
+Epoch 142/198, Loss: 0.0486, Validation Accuracy: 0.5560
+Epoch 143/198, Loss: 0.0621, Validation Accuracy: 0.5735
+Epoch 144/198, Loss: 0.0319, Validation Accuracy: 0.5682
+Epoch 145/198, Loss: 0.0383, Validation Accuracy: 0.5720
+Epoch 146/198, Loss: 0.0426, Validation Accuracy: 0.5689
+Epoch 147/198, Loss: 0.0806, Validation Accuracy: 0.5628
+Epoch 148/198, Loss: 0.0449, Validation Accuracy: 0.5727
+Epoch 149/198, Loss: 0.0372, Validation Accuracy: 0.5552
+Epoch 150/198, Loss: 0.0560, Validation Accuracy: 0.5666
+Epoch 151/198, Loss: 0.0295, Validation Accuracy: 0.5674
+Epoch 152/198, Loss: 0.0435, Validation Accuracy: 0.5613
+Epoch 153/198, Loss: 0.0476, Validation Accuracy: 0.5590
+Epoch 154/198, Loss: 0.0204, Validation Accuracy: 0.5880
+Epoch 155/198, Loss: 0.0360, Validation Accuracy: 0.5682
+Epoch 156/198, Loss: 0.0392, Validation Accuracy: 0.5575
+Epoch 157/198, Loss: 0.0432, Validation Accuracy: 0.5819
+Epoch 158/198, Loss: 0.0478, Validation Accuracy: 0.5811
+Epoch 159/198, Loss: 0.0541, Validation Accuracy: 0.5590
+Epoch 160/198, Loss: 0.0237, Validation Accuracy: 0.5773
+Epoch 161/198, Loss: 0.0098, Validation Accuracy: 0.5781
+Epoch 162/198, Loss: 0.0241, Validation Accuracy: 0.5720
+Epoch 163/198, Loss: 0.0382, Validation Accuracy: 0.5743
+Epoch 164/198, Loss: 0.0452, Validation Accuracy: 0.5712
+Epoch 165/198, Loss: 0.0463, Validation Accuracy: 0.5674
+Epoch 166/198, Loss: 0.0464, Validation Accuracy: 0.5788
+Epoch 167/198, Loss: 0.0249, Validation Accuracy: 0.5704
+Epoch 168/198, Loss: 0.0371, Validation Accuracy: 0.5750
+Epoch 169/198, Loss: 0.0314, Validation Accuracy: 0.5468
+Epoch 170/198, Loss: 0.0435, Validation Accuracy: 0.5758
+Epoch 171/198, Loss: 0.0499, Validation Accuracy: 0.5674
+Epoch 172/198, Loss: 0.0392, Validation Accuracy: 0.5743
+Epoch 173/198, Loss: 0.0347, Validation Accuracy: 0.5750
+Epoch 174/198, Loss: 0.0193, Validation Accuracy: 0.5826
+Epoch 175/198, Loss: 0.0242, Validation Accuracy: 0.5613
+Epoch 176/198, Loss: 0.1553, Validation Accuracy: 0.5354
+Epoch 177/198, Loss: 0.0548, Validation Accuracy: 0.5651
+Epoch 178/198, Loss: 0.0352, Validation Accuracy: 0.5621
+Epoch 179/198, Loss: 0.0218, Validation Accuracy: 0.5765
+Epoch 180/198, Loss: 0.0262, Validation Accuracy: 0.5605
+Epoch 181/198, Loss: 0.0253, Validation Accuracy: 0.5727
+Epoch 182/198, Loss: 0.0418, Validation Accuracy: 0.5583
+Epoch 183/198, Loss: 0.0238, Validation Accuracy: 0.5636
+Epoch 184/198, Loss: 0.0324, Validation Accuracy: 0.5514
+Epoch 185/198, Loss: 0.0162, Validation Accuracy: 0.5720
+Epoch 186/198, Loss: 0.0468, Validation Accuracy: 0.5605
+Epoch 187/198, Loss: 0.0304, Validation Accuracy: 0.5651
+Epoch 188/198, Loss: 0.0312, Validation Accuracy: 0.5689
+Epoch 189/198, Loss: 0.0207, Validation Accuracy: 0.5659
+Epoch 190/198, Loss: 0.0125, Validation Accuracy: 0.5720
+Epoch 191/198, Loss: 0.0226, Validation Accuracy: 0.5826
+Epoch 192/198, Loss: 0.0461, Validation Accuracy: 0.5613
+Epoch 193/198, Loss: 0.0441, Validation Accuracy: 0.5659
+Epoch 194/198, Loss: 0.0216, Validation Accuracy: 0.5704
+Epoch 195/198, Loss: 0.0100, Validation Accuracy: 0.5621
+Epoch 196/198, Loss: 0.0268, Validation Accuracy: 0.5575
+Epoch 197/198, Loss: 0.0230, Validation Accuracy: 0.5659
+Epoch 198/198, Loss: 0.0082, Validation Accuracy: 0.5613
+Training complete. Best Validation Accuracy: 0.5963
+Training finished. Evaluating...
+Performing bootstrapping...
+Bootstrapped Accuracy: 0.5613 [0.5339, 0.5880]
+=== JOB_STATISTICS ===
+=== current date     : Mon 09 Dec 2024 02:26:59 PM CET
+= Job-ID             : 952983 on tinygpu
+= Job-Name           : s1_Resnet_notpretrained
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 20:00:00
+= Elapsed runtime    : 01:43:58
+= Total RAM usage    : 0.6 GiB of requested  GiB (%)   
+= Node list          : tg060
+= Subm/Elig/Start/End: 2024-12-09T12:43:00 / 2024-12-09T12:43:00 / 2024-12-09T12:43:01 / 2024-12-09T14:26:59
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:18:00.0, 1408571, 57 %, 42 %, 3608 MiB, 6186914 ms

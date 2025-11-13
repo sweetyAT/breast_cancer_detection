@@ -1,0 +1,19 @@
+# Ignore datasets
+Datasets/
+Preprocessed_Data/
+Raw Data/
+Patch_datasets/
+*.tar.gz
+
+# Ignore model weights
+*.pth
+*.npz
+
+# Ignore large images
+*.jpeg
+*.jpg
+*.png
+*.dcm
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/

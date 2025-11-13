@@ -1,0 +1,91 @@
+### Starting TaskPrologue of job 998474 on tg069 at Fri 21 Feb 2025 02:20:45 PM CET
+Running on cores 4-5,12-13,20-21,28-29 with governor ondemand
+Fri Feb 21 14:20:45 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:AF:00.0 Off |                  N/A |
+| 28%   33C    P8             22W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+/home/hpc/iwso/iwso166h/confusion_matrix.py:34: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  resnet_model.load_state_dict(torch.load(resnet_model_path, map_location=device))
+/home/hpc/iwso/iwso166h/confusion_matrix.py:41: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  vgg16_model.load_state_dict(torch.load(vgg16_model_path, map_location=device))
+
+Evaluation Metrics for ResNet50:
+Accuracy: 51.11%
+Precision: 46.57%
+Recall: 51.11%
+F1-Score: 46.76%
+
+Classification Report for ResNet50:
+                precision    recall  f1-score   support
+
+    BACKGROUND       0.71      0.85      0.77     65600
+   calc_BENIGN       0.16      0.03      0.04     18050
+calc_MALIGNANT       0.17      0.31      0.22     14640
+   mass_BENIGN       0.28      0.29      0.29     18020
+mass_MALIGNANT       0.28      0.06      0.09     14670
+
+      accuracy                           0.51    130980
+     macro avg       0.32      0.31      0.28    130980
+  weighted avg       0.47      0.51      0.47    130980
+
+
+Evaluation Metrics for VGG16:
+Accuracy: 27.81%
+Precision: 47.70%
+Recall: 27.81%
+F1-Score: 30.91%
+
+Classification Report for VGG16:
+                precision    recall  f1-score   support
+
+    BACKGROUND       0.78      0.29      0.42     65600
+   calc_BENIGN       0.18      0.11      0.14     18050
+calc_MALIGNANT       0.13      0.12      0.13     14640
+   mass_BENIGN       0.27      0.43      0.33     18020
+mass_MALIGNANT       0.11      0.40      0.18     14670
+
+      accuracy                           0.28    130980
+     macro avg       0.29      0.27      0.24    130980
+  weighted avg       0.48      0.28      0.31    130980
+
+=== JOB_STATISTICS ===
+=== current date     : Fri 21 Feb 2025 02:41:49 PM CET
+= Job-ID             : 998474 on tinygpu
+= Job-Name           : confusion_matrix
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:21:07
+= Total RAM usage    : 0.7 GiB of requested  GiB (%)   
+= Node list          : tg069
+= Subm/Elig/Start/End: 2025-02-21T13:33:26 / 2025-02-21T13:33:26 / 2025-02-21T14:20:42 / 2025-02-21T14:41:49
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc           82.4G   104.9G   209.7G        N/A  37,760      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /home/woody         36.8G  1000.0G  1500.0G        N/A     753K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:AF:00.0, 2698298, 33 %, 24 %, 2890 MiB, 1206165 ms

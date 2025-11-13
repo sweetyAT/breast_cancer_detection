@@ -1,0 +1,98 @@
+### Starting TaskPrologue of job 958045 on tg060 at Wed 18 Dec 2024 03:29:23 PM CET
+Running on cores 4-5,12-13,16,20,28-29 with governor ondemand
+Wed Dec 18 15:29:23 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:86:00.0 Off |                  N/A |
+| 28%   28C    P8              5W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Saving patches for S1 Train dataset...
+Patches saved to /home/hpc/iwso/iwso166h/patch_datasets/S1_patches/Train/
+Saving patches for S1 Test dataset...
+Patches saved to /home/hpc/iwso/iwso166h/patch_datasets/S1_patches/Test/
+Training ResNet50...
+Stage: ResNet50 Stage 1, Epoch [1/3], Loss: 1.1177, Accuracy: 0.5392
+Stage: ResNet50 Stage 1, Epoch [2/3], Loss: 1.0156, Accuracy: 0.5752
+Stage: ResNet50 Stage 1, Epoch [3/3], Loss: 0.9752, Accuracy: 0.5824
+Stage: ResNet50 Stage 2, Epoch [1/10], Loss: 0.7952, Accuracy: 0.6689
+Stage: ResNet50 Stage 2, Epoch [2/10], Loss: 0.6983, Accuracy: 0.7074
+Stage: ResNet50 Stage 2, Epoch [3/10], Loss: 0.6393, Accuracy: 0.7248
+Stage: ResNet50 Stage 2, Epoch [4/10], Loss: 0.6178, Accuracy: 0.7396
+Stage: ResNet50 Stage 2, Epoch [5/10], Loss: 0.6139, Accuracy: 0.7459
+Stage: ResNet50 Stage 2, Epoch [6/10], Loss: 0.5905, Accuracy: 0.7597
+Stage: ResNet50 Stage 2, Epoch [7/10], Loss: 0.5676, Accuracy: 0.7653
+Stage: ResNet50 Stage 2, Epoch [8/10], Loss: 0.5554, Accuracy: 0.7725
+Stage: ResNet50 Stage 2, Epoch [9/10], Loss: 0.5498, Accuracy: 0.7773
+Stage: ResNet50 Stage 2, Epoch [10/10], Loss: 0.5287, Accuracy: 0.7829
+Stage: ResNet50 Stage 3, Epoch [1/37], Loss: 0.4836, Accuracy: 0.8083
+Stage: ResNet50 Stage 3, Epoch [2/37], Loss: 0.4675, Accuracy: 0.8056
+Stage: ResNet50 Stage 3, Epoch [3/37], Loss: 0.4548, Accuracy: 0.8180
+Stage: ResNet50 Stage 3, Epoch [4/37], Loss: 0.4499, Accuracy: 0.8205
+Stage: ResNet50 Stage 3, Epoch [5/37], Loss: 0.4323, Accuracy: 0.8306
+Stage: ResNet50 Stage 3, Epoch [6/37], Loss: 0.4234, Accuracy: 0.8268
+Stage: ResNet50 Stage 3, Epoch [7/37], Loss: 0.4240, Accuracy: 0.8302
+Stage: ResNet50 Stage 3, Epoch [8/37], Loss: 0.4132, Accuracy: 0.8385
+Stage: ResNet50 Stage 3, Epoch [9/37], Loss: 0.4090, Accuracy: 0.8392
+Stage: ResNet50 Stage 3, Epoch [10/37], Loss: 0.4011, Accuracy: 0.8354
+Stage: ResNet50 Stage 3, Epoch [11/37], Loss: 0.3902, Accuracy: 0.8468
+Stage: ResNet50 Stage 3, Epoch [12/37], Loss: 0.3859, Accuracy: 0.8419
+Stage: ResNet50 Stage 3, Epoch [13/37], Loss: 0.3885, Accuracy: 0.8453
+Stage: ResNet50 Stage 3, Epoch [14/37], Loss: 0.3816, Accuracy: 0.8505
+Stage: ResNet50 Stage 3, Epoch [15/37], Loss: 0.3723, Accuracy: 0.8520
+Stage: ResNet50 Stage 3, Epoch [16/37], Loss: 0.3646, Accuracy: 0.8646
+Stage: ResNet50 Stage 3, Epoch [17/37], Loss: 0.3580, Accuracy: 0.8610
+Stage: ResNet50 Stage 3, Epoch [18/37], Loss: 0.3693, Accuracy: 0.8536
+Stage: ResNet50 Stage 3, Epoch [19/37], Loss: 0.3539, Accuracy: 0.8579
+Stage: ResNet50 Stage 3, Epoch [20/37], Loss: 0.3441, Accuracy: 0.8631
+Stage: ResNet50 Stage 3, Epoch [21/37], Loss: 0.3465, Accuracy: 0.8678
+Stage: ResNet50 Stage 3, Epoch [22/37], Loss: 0.3429, Accuracy: 0.8658
+Stage: ResNet50 Stage 3, Epoch [23/37], Loss: 0.3398, Accuracy: 0.8687
+Stage: ResNet50 Stage 3, Epoch [24/37], Loss: 0.3273, Accuracy: 0.8734
+Stage: ResNet50 Stage 3, Epoch [25/37], Loss: 0.3086, Accuracy: 0.8770
+Stage: ResNet50 Stage 3, Epoch [26/37], Loss: 0.3197, Accuracy: 0.8813
+Stage: ResNet50 Stage 3, Epoch [27/37], Loss: 0.3127, Accuracy: 0.8752
+Stage: ResNet50 Stage 3, Epoch [28/37], Loss: 0.3139, Accuracy: 0.8786
+Stage: ResNet50 Stage 3, Epoch [29/37], Loss: 0.2997, Accuracy: 0.8842
+Stage: ResNet50 Stage 3, Epoch [30/37], Loss: 0.3046, Accuracy: 0.8838
+Stage: ResNet50 Stage 3, Epoch [31/37], Loss: 0.2953, Accuracy: 0.8878
+Stage: ResNet50 Stage 3, Epoch [32/37], Loss: 0.2767, Accuracy: 0.8962
+Stage: ResNet50 Stage 3, Epoch [33/37], Loss: 0.2923, Accuracy: 0.8858
+Stage: ResNet50 Stage 3, Epoch [34/37], Loss: 0.2716, Accuracy: 0.9023
+Stage: ResNet50 Stage 3, Epoch [35/37], Loss: 0.2751, Accuracy: 0.8968
+Stage: ResNet50 Stage 3, Epoch [36/37], Loss: 0.2636, Accuracy: 0.8977
+Stage: ResNet50 Stage 3, Epoch [37/37], Loss: 0.2635, Accuracy: 0.9020
+=== JOB_STATISTICS ===
+=== current date     : Wed 18 Dec 2024 03:53:27 PM CET
+= Job-ID             : 958045 on tinygpu
+= Job-Name           : S1_Patch_Classifier
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:24:21
+= Total RAM usage    : 0.7 GiB of requested  GiB (%)   
+= Node list          : tg060
+= Subm/Elig/Start/End: 2024-12-18T15:29:02 / 2024-12-18T15:29:02 / 2024-12-18T15:29:06 / 2024-12-18T15:53:27
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:86:00.0, 82307, 68 %, 49 %, 3510 MiB, 1380245 ms

@@ -1,0 +1,47 @@
+### Starting TaskPrologue of job 970445 on tg066 at Thu 09 Jan 2025 08:20:13 PM CET
+Running on cores 0-1,8-9,17,20,24-25 with governor ondemand
+Thu Jan  9 20:20:13 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:18:00.0 Off |                  N/A |
+| 27%   26C    P8             15W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Saving patches for S10 Train dataset...
+Saved patches for Train dataset.
+Saving patches for S10 Test dataset...
+Saved patches for Test dataset.
+Patch generation and saving completed.
+=== JOB_STATISTICS ===
+=== current date     : Fri 10 Jan 2025 12:40:03 AM CET
+= Job-ID             : 970445 on tinygpu
+= Job-Name           : mapping
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 04:20:12
+= Total RAM usage    : 0.3 GiB of requested  GiB (%)   
+= Node list          : tg066
+= Subm/Elig/Start/End: 2025-01-09T20:05:50 / 2025-01-09T20:05:50 / 2025-01-09T20:19:51 / 2025-01-10T00:40:03
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

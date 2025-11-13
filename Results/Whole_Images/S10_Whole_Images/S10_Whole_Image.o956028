@@ -1,0 +1,147 @@
+### Starting TaskPrologue of job 956028 on tg060 at Sat 14 Dec 2024 08:30:08 PM CET
+Running on cores 2-3,10-11,18-19,26-27 with governor ondemand
+Sat Dec 14 20:30:08 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:3B:00.0 Off |                  N/A |
+| 28%   25C    P8              5W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Training ResNet50 on S10 dataset...
+Epoch [1/30], Loss: 1.0111, Accuracy: 56.00%
+Epoch [2/30], Loss: 0.9532, Accuracy: 58.56%
+Epoch [3/30], Loss: 0.9424, Accuracy: 59.08%
+Epoch [4/30], Loss: 0.9402, Accuracy: 59.04%
+Epoch [5/30], Loss: 0.9349, Accuracy: 59.33%
+Epoch [6/30], Loss: 0.9277, Accuracy: 59.99%
+Epoch [7/30], Loss: 0.9300, Accuracy: 59.80%
+Epoch [8/30], Loss: 0.9238, Accuracy: 60.00%
+Epoch [9/30], Loss: 0.9251, Accuracy: 60.01%
+Epoch [10/30], Loss: 0.9204, Accuracy: 60.16%
+Epoch [11/30], Loss: 0.9239, Accuracy: 60.29%
+Epoch [12/30], Loss: 0.9203, Accuracy: 60.44%
+Epoch [13/30], Loss: 0.9187, Accuracy: 60.28%
+Epoch [14/30], Loss: 0.9199, Accuracy: 60.12%
+Epoch [15/30], Loss: 0.9240, Accuracy: 60.05%
+Epoch [16/30], Loss: 0.9116, Accuracy: 60.71%
+Epoch [17/30], Loss: 0.9106, Accuracy: 60.74%
+Epoch [18/30], Loss: 0.9076, Accuracy: 60.69%
+Epoch [19/30], Loss: 0.9209, Accuracy: 60.07%
+Epoch [20/30], Loss: 0.9179, Accuracy: 60.22%
+Epoch [21/30], Loss: 0.9154, Accuracy: 60.61%
+Epoch [22/30], Loss: 0.9170, Accuracy: 60.23%
+Epoch [23/30], Loss: 0.9097, Accuracy: 60.83%
+Epoch [24/30], Loss: 0.9117, Accuracy: 60.75%
+Epoch [25/30], Loss: 0.9121, Accuracy: 60.75%
+Epoch [26/30], Loss: 0.9159, Accuracy: 60.51%
+Epoch [27/30], Loss: 0.9125, Accuracy: 60.44%
+Epoch [28/30], Loss: 0.9082, Accuracy: 60.94%
+Epoch [29/30], Loss: 0.9086, Accuracy: 60.47%
+Epoch [30/30], Loss: 0.9076, Accuracy: 60.92%
+Epoch [1/20], Loss: 0.8559, Accuracy: 63.55%
+Epoch [2/20], Loss: 0.7994, Accuracy: 66.78%
+Epoch [3/20], Loss: 0.7808, Accuracy: 67.53%
+Epoch [4/20], Loss: 0.7534, Accuracy: 68.73%
+Epoch [5/20], Loss: 0.7413, Accuracy: 69.27%
+Epoch [6/20], Loss: 0.7293, Accuracy: 69.63%
+Epoch [7/20], Loss: 0.7211, Accuracy: 70.28%
+Epoch [8/20], Loss: 0.7111, Accuracy: 70.57%
+Epoch [9/20], Loss: 0.7009, Accuracy: 70.76%
+Epoch [10/20], Loss: 0.6984, Accuracy: 70.99%
+Epoch [11/20], Loss: 0.6950, Accuracy: 71.45%
+Epoch [12/20], Loss: 0.6841, Accuracy: 71.54%
+Epoch [13/20], Loss: 0.6847, Accuracy: 72.09%
+Epoch [14/20], Loss: 0.6748, Accuracy: 72.39%
+Epoch [15/20], Loss: 0.6688, Accuracy: 72.59%
+Epoch [16/20], Loss: 0.6748, Accuracy: 72.38%
+Epoch [17/20], Loss: 0.6666, Accuracy: 72.83%
+Epoch [18/20], Loss: 0.6608, Accuracy: 72.86%
+Epoch [19/20], Loss: 0.6492, Accuracy: 73.49%
+Epoch [20/20], Loss: 0.6565, Accuracy: 73.03%
+Model saved to S10_patch_classifier_resnet.pth
+Training VGG16 on S10 dataset...
+Epoch [1/30], Loss: 0.9925, Accuracy: 56.26%
+Epoch [2/30], Loss: 0.9608, Accuracy: 57.26%
+Epoch [3/30], Loss: 0.9445, Accuracy: 58.38%
+Epoch [4/30], Loss: 0.9466, Accuracy: 58.19%
+Epoch [5/30], Loss: 0.9476, Accuracy: 58.40%
+Epoch [6/30], Loss: 0.9481, Accuracy: 58.22%
+Epoch [7/30], Loss: 0.9395, Accuracy: 58.78%
+Epoch [8/30], Loss: 0.9350, Accuracy: 58.84%
+Epoch [9/30], Loss: 0.9336, Accuracy: 59.13%
+Epoch [10/30], Loss: 0.9417, Accuracy: 58.52%
+Epoch [11/30], Loss: 0.9354, Accuracy: 59.05%
+Epoch [12/30], Loss: 0.9372, Accuracy: 58.71%
+Epoch [13/30], Loss: 0.9392, Accuracy: 58.65%
+Epoch [14/30], Loss: 0.9377, Accuracy: 58.88%
+Epoch [15/30], Loss: 0.9377, Accuracy: 58.71%
+Epoch [16/30], Loss: 0.9353, Accuracy: 58.94%
+Epoch [17/30], Loss: 0.9406, Accuracy: 58.47%
+Epoch [18/30], Loss: 0.9347, Accuracy: 59.25%
+Epoch [19/30], Loss: 0.9318, Accuracy: 59.33%
+Epoch [20/30], Loss: 0.9358, Accuracy: 58.96%
+Epoch [21/30], Loss: 0.9356, Accuracy: 58.97%
+Epoch [22/30], Loss: 0.9336, Accuracy: 59.01%
+Epoch [23/30], Loss: 0.9304, Accuracy: 59.15%
+Epoch [24/30], Loss: 0.9320, Accuracy: 59.17%
+Epoch [25/30], Loss: 0.9320, Accuracy: 58.96%
+Epoch [26/30], Loss: 0.9401, Accuracy: 58.25%
+Epoch [27/30], Loss: 0.9413, Accuracy: 58.39%
+Epoch [28/30], Loss: 0.9344, Accuracy: 59.03%
+Epoch [29/30], Loss: 0.9391, Accuracy: 58.85%
+Epoch [30/30], Loss: 0.9342, Accuracy: 58.70%
+Epoch [1/20], Loss: 0.8430, Accuracy: 64.06%
+Epoch [2/20], Loss: 0.8047, Accuracy: 66.35%
+Epoch [3/20], Loss: 0.7903, Accuracy: 66.82%
+Epoch [4/20], Loss: 0.7890, Accuracy: 67.30%
+Epoch [5/20], Loss: 0.7872, Accuracy: 67.11%
+Epoch [6/20], Loss: 0.7879, Accuracy: 67.12%
+Epoch [7/20], Loss: 0.7932, Accuracy: 66.86%
+Epoch [8/20], Loss: 0.7800, Accuracy: 67.52%
+Epoch [9/20], Loss: 0.7854, Accuracy: 67.13%
+Epoch [10/20], Loss: 0.7869, Accuracy: 67.32%
+Epoch [11/20], Loss: 0.7892, Accuracy: 67.16%
+Epoch [12/20], Loss: 0.7873, Accuracy: 67.20%
+Epoch [13/20], Loss: 0.7931, Accuracy: 66.54%
+Epoch [14/20], Loss: 0.7875, Accuracy: 67.21%
+Epoch [15/20], Loss: 0.7848, Accuracy: 67.41%
+Epoch [16/20], Loss: 0.7885, Accuracy: 67.11%
+Epoch [17/20], Loss: 0.7952, Accuracy: 66.78%
+Epoch [18/20], Loss: 0.7922, Accuracy: 66.76%
+Epoch [19/20], Loss: 0.7890, Accuracy: 67.41%
+Epoch [20/20], Loss: 0.7871, Accuracy: 67.33%
+Model saved to S10_patch_classifier_vgg16.pth
+=== JOB_STATISTICS ===
+=== current date     : Sun 15 Dec 2024 06:55:16 AM CET
+= Job-ID             : 956028 on tinygpu
+= Job-Name           : S10_Whole_Image
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 10:25:26
+= Total RAM usage    : 0.7 GiB of requested  GiB (%)   
+= Node list          : tg060
+= Subm/Elig/Start/End: 2024-12-14T20:29:49 / 2024-12-14T20:29:49 / 2024-12-14T20:29:50 / 2024-12-15T06:55:16
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 3520267, 34 %, 27 %, 9122 MiB, 37459584 ms

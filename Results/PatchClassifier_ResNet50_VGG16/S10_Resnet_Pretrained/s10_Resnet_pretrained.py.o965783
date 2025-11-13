@@ -1,0 +1,61 @@
+### Starting TaskPrologue of job 965783 on tg06b at Thu 02 Jan 2025 05:58:14 PM CET
+Running on cores 0-1,8-9,17-18,24-25 with governor ondemand
+Thu Jan  2 17:58:14 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:18:00.0 Off |                  N/A |
+| 27%   27C    P8              3W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Starting training...
+Epoch 1/24, Loss: 396.8042, Validation Accuracy: 0.7753
+Model saved at epoch 1 with accuracy: 0.7753
+Epoch 2/24, Loss: 389.6857, Validation Accuracy: 0.7753
+Epoch 3/24, Loss: 387.4907, Validation Accuracy: 0.7753
+Epoch 4/24, Loss: 388.5052, Validation Accuracy: 0.7753
+Epoch 5/24, Loss: 388.2949, Validation Accuracy: 0.7753
+Epoch 6/24, Loss: 387.8263, Validation Accuracy: 0.7753
+Early stopping at epoch 6. No improvement in validation accuracy.
+Training complete. Best Validation Accuracy: 0.7753 at Epoch 1
+
+Performing bootstrapping...
+Bootstrapped Accuracy: 77.56% [95% CI: 76.81%, 78.33%]
+
+Bootstrapping results saved in: bootstrap_results_percentage.npy
+=== JOB_STATISTICS ===
+=== current date     : Fri 03 Jan 2025 01:32:35 AM CET
+= Job-ID             : 965783 on tinygpu
+= Job-Name           : s10_Resnet_pretrained.py
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 07:34:24
+= Total RAM usage    : 0.8 GiB of requested  GiB (%)   
+= Node list          : tg06b
+= Subm/Elig/Start/End: 2025-01-02T17:58:11 / 2025-01-02T17:58:11 / 2025-01-02T17:58:11 / 2025-01-03T01:32:35
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc           38.4G   104.9G   209.7G        N/A     207K     500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:18:00.0, 1206343, 38 %, 13 %, 6514 MiB, 27228100 ms

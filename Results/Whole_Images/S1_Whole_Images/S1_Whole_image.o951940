@@ -1,0 +1,111 @@
+### Starting TaskPrologue of job 951940 on tg065 at Fri 06 Dec 2024 04:07:15 PM CET
+Running on cores 6-7,14-15,22-23,30-31 with governor ondemand
+Fri Dec  6 16:07:15 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:AF:00.0 Off |                  N/A |
+| 27%   27C    P8              7W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Training ResNet50 on S1 dataset...
+Epoch [1/30], Loss: 1.1921335030246425, Accuracy: 50.585585585585584%
+Epoch [2/30], Loss: 1.156725374696491, Accuracy: 50.4954954954955%
+Epoch [3/30], Loss: 1.134626155407042, Accuracy: 51.373873873873876%
+Epoch [4/30], Loss: 1.1148739699710597, Accuracy: 52.567567567567565%
+Epoch [5/30], Loss: 1.0893744699522718, Accuracy: 54.84234234234234%
+Epoch [6/30], Loss: 1.0902332383233149, Accuracy: 53.58108108108108%
+Epoch [7/30], Loss: 1.0795111842352796, Accuracy: 55.33783783783784%
+Epoch [8/30], Loss: 1.0603781734970776, Accuracy: 54.414414414414416%
+Epoch [9/30], Loss: 1.0639292388348967, Accuracy: 55.585585585585584%
+Epoch [10/30], Loss: 1.0519416223036813, Accuracy: 55.788288288288285%
+Epoch [11/30], Loss: 1.0617319518247166, Accuracy: 55.653153153153156%
+Epoch [12/30], Loss: 1.058742148019709, Accuracy: 55.945945945945944%
+Epoch [13/30], Loss: 1.0538511654949403, Accuracy: 56.711711711711715%
+Epoch [14/30], Loss: 1.0315294276755136, Accuracy: 56.869369369369366%
+Epoch [15/30], Loss: 1.056566896376846, Accuracy: 55.112612612612615%
+Epoch [16/30], Loss: 1.0420792213464911, Accuracy: 55.427927927927925%
+Epoch [17/30], Loss: 1.0356758134456368, Accuracy: 56.486486486486484%
+Epoch [18/30], Loss: 1.0392447484506142, Accuracy: 56.08108108108108%
+Epoch [19/30], Loss: 1.0350185011286994, Accuracy: 57.072072072072075%
+Epoch [20/30], Loss: 1.027149781963981, Accuracy: 56.891891891891895%
+Epoch [21/30], Loss: 1.0259344790567149, Accuracy: 56.306306306306304%
+Epoch [22/30], Loss: 1.000932440732245, Accuracy: 58.693693693693696%
+Epoch [23/30], Loss: 0.9978183027289741, Accuracy: 58.71621621621622%
+Epoch [24/30], Loss: 0.983071682568606, Accuracy: 59.369369369369366%
+Epoch [25/30], Loss: 0.9961847847445054, Accuracy: 58.55855855855856%
+Epoch [26/30], Loss: 1.004674030931012, Accuracy: 58.35585585585586%
+Epoch [27/30], Loss: 1.016101010259543, Accuracy: 57.31981981981982%
+Epoch [28/30], Loss: 1.001211737958832, Accuracy: 57.972972972972975%
+Epoch [29/30], Loss: 1.0268582554450174, Accuracy: 56.1036036036036%
+Epoch [30/30], Loss: 1.0020000122537887, Accuracy: 57.81531531531532%
+Epoch [1/20], Loss: 0.9219758542313299, Accuracy: 61.44144144144144%
+Epoch [2/20], Loss: 0.867660477488545, Accuracy: 64.09909909909909%
+Epoch [3/20], Loss: 0.8108421128627064, Accuracy: 66.509009009009%
+Epoch [4/20], Loss: 0.8027114374208608, Accuracy: 65.94594594594595%
+Epoch [5/20], Loss: 0.7683271826520721, Accuracy: 68.08558558558559%
+Epoch [6/20], Loss: 0.7572450874622928, Accuracy: 69.16666666666667%
+Epoch [7/20], Loss: 0.7376651542098681, Accuracy: 69.14414414414415%
+Epoch [8/20], Loss: 0.7493778664051861, Accuracy: 68.91891891891892%
+Epoch [9/20], Loss: 0.7254771937828024, Accuracy: 70.13513513513513%
+Epoch [10/20], Loss: 0.7288353114977253, Accuracy: 69.63963963963964%
+Epoch [11/20], Loss: 0.708578786993953, Accuracy: 70.6981981981982%
+Epoch [12/20], Loss: 0.7073096090779317, Accuracy: 70.47297297297297%
+Epoch [13/20], Loss: 0.7199162750383776, Accuracy: 69.72972972972973%
+Epoch [14/20], Loss: 0.7186375163001562, Accuracy: 70.49549549549549%
+Epoch [15/20], Loss: 0.7186349673161014, Accuracy: 69.7072072072072%
+Epoch [16/20], Loss: 0.718178725854372, Accuracy: 69.68468468468468%
+Epoch [17/20], Loss: 0.730658723791088, Accuracy: 69.97747747747748%
+Epoch [18/20], Loss: 0.6890569607501741, Accuracy: 71.57657657657657%
+Epoch [19/20], Loss: 0.7163249750698178, Accuracy: 70.45045045045045%
+Epoch [20/20], Loss: 0.6854618590872584, Accuracy: 71.3963963963964%
+Model saved to S1_patch_classifier_resnet.pth
+Training VGG16 on S1 dataset...
+Traceback (most recent call last):
+  File "/home/hpc/iwso/iwso166h/S1_Whole_Image.py", line 179, in <module>
+    train_model("VGG16", "S1_patch_classifier_vgg16.pth")
+  File "/home/hpc/iwso/iwso166h/S1_Whole_Image.py", line 94, in train_model
+    for param in model.fc.parameters():  # Unfreeze the final layer
+                 ^^^^^^^^
+  File "/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1931, in __getattr__
+    raise AttributeError(
+AttributeError: 'VGG' object has no attribute 'fc'
+=== JOB_STATISTICS ===
+=== current date     : Fri 06 Dec 2024 04:47:25 PM CET
+= Job-ID             : 951940 on tinygpu
+= Job-Name           : S1_Whole_image
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 10:00:00
+= Elapsed runtime    : 00:40:27
+= Total RAM usage    : 0.6 GiB of requested  GiB (%)   
+= Node list          : tg065
+= Subm/Elig/Start/End: 2024-12-06T16:06:57 / 2024-12-06T16:06:57 / 2024-12-06T16:06:58 / 2024-12-06T16:47:25
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:AF:00.0, 733441, 45 %, 19 %, 1208 MiB, 2377889 ms

@@ -1,0 +1,64 @@
+### Starting TaskPrologue of job 955234 on tg06b at Thu 12 Dec 2024 11:17:41 PM CET
+Running on cores 4-5,12-13,20-21,28-29 with governor ondemand
+Thu Dec 12 23:17:41 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:86:00.0 Off |                  N/A |
+| 27%   25C    P8             21W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Starting training...
+Epoch 1/24, Loss: 402.6910, Validation Accuracy: 0.7730
+Model saved at epoch 1 with accuracy: 0.7730
+Epoch 2/24, Loss: 391.8674, Validation Accuracy: 0.7767
+Model saved at epoch 2 with accuracy: 0.7767
+Epoch 3/24, Loss: 390.3326, Validation Accuracy: 0.7680
+Epoch 4/24, Loss: 391.2837, Validation Accuracy: 0.7767
+Epoch 5/24, Loss: 390.0714, Validation Accuracy: 0.7767
+Epoch 6/24, Loss: 389.1700, Validation Accuracy: 0.7767
+Epoch 7/24, Loss: 390.3209, Validation Accuracy: 0.7672
+Early stopping at epoch 7. No improvement in validation accuracy.
+Training complete. Best Validation Accuracy: 0.7767 at Epoch 2
+
+Performing bootstrapping...
+Bootstrapped Accuracy: 76.75% [95% CI: 76.08%, 77.51%]
+
+Bootstrapping results saved in: bootstrap_results_not_pretrained.npy
+=== JOB_STATISTICS ===
+=== current date     : Fri 13 Dec 2024 07:09:06 AM CET
+= Job-ID             : 955234 on tinygpu
+= Job-Name           : s10_Resnet_notpretrained
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 07:51:37
+= Total RAM usage    : 0.6 GiB of requested  GiB (%)   
+= Node list          : tg06b
+= Subm/Elig/Start/End: 2024-12-12T23:17:18 / 2024-12-12T23:17:18 / 2024-12-12T23:17:29 / 2024-12-13T07:09:06
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc           32.6G   104.9G   209.7G        N/A     100K     500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /home/woody          0.0K  1000.0G  1500.0G        N/A       1    5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:86:00.0, 3675195, 36 %, 13 %, 6516 MiB, 28229788 ms

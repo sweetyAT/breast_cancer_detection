@@ -1,0 +1,59 @@
+### Starting TaskPrologue of job 974871 on tg069 at Thu 16 Jan 2025 07:46:38 PM CET
+Running on cores 0-1,8-9,17,19,24-25 with governor ondemand
+Thu Jan 16 19:46:38 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 565.57.01              Driver Version: 565.57.01      CUDA Version: 12.7     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:18:00.0 Off |                  N/A |
+| 29%   26C    P8             14W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/hpc/iwso/iwso166h/.venv/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Epoch [1/10], ResNet50 Loss: 11296.4325, VGG16 Loss: 13275.1769
+Epoch [2/10], ResNet50 Loss: 4770.7654, VGG16 Loss: 6746.0264
+Epoch [3/10], ResNet50 Loss: 2721.3986, VGG16 Loss: 3526.1004
+Epoch [4/10], ResNet50 Loss: 1943.9873, VGG16 Loss: 2491.9296
+Epoch [5/10], ResNet50 Loss: 1523.8551, VGG16 Loss: 2012.8701
+Epoch [6/10], ResNet50 Loss: 1250.7742, VGG16 Loss: 1746.1246
+Epoch [7/10], ResNet50 Loss: 1060.1550, VGG16 Loss: 1564.8400
+Epoch [8/10], ResNet50 Loss: 904.6652, VGG16 Loss: 1436.6817
+Epoch [9/10], ResNet50 Loss: 813.5196, VGG16 Loss: 1386.7186
+Epoch [10/10], ResNet50 Loss: 703.3432, VGG16 Loss: 1308.1755
+=== JOB_STATISTICS ===
+=== current date     : Fri 17 Jan 2025 02:21:59 PM CET
+= Job-ID             : 974871 on tinygpu
+= Job-Name           : Train_with_weights
+= Job-Command        : /home/hpc/iwso/iwso166h/fpn_normal.sh
+= Initial workdir    : /home/hpc/iwso/iwso166h
+= Queue/Partition    : work
+= Slurm account      : iwso with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 18:35:40
+= Total RAM usage    : 1.2 GiB of requested  GiB (%)   
+= Node list          : tg069
+= Subm/Elig/Start/End: 2025-01-16T19:46:18 / 2025-01-16T19:46:18 / 2025-01-16T19:46:19 / 2025-01-17T14:21:59
+======================
+=== Quota infos ======
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:18:00.0, 3000595, 63 %, 49 %, 10588 MiB, 66852737 ms
